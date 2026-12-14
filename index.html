@@ -24,6 +24,7 @@
     <nav class="container nav" aria-label="Principal">
       <a href="#topo" class="logo"><span class="accent">&gt;</span> flavio.barbosa<span class="accent cursor">_</span></a>
       <div class="nav-links">
+        <a class="navlink" href="#impacto">Impacto</a>
         <a class="navlink" href="#sobre">Sobre</a>
         <a class="navlink" href="#projetos">Projetos</a>
         <a class="navlink" href="#stack">Stack</a>
@@ -43,12 +44,10 @@
           <a class="btn" href="#projetos">Ver projetos
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
           </a>
-          <!-- BOTÃO DO CURRÍCULO (volta quando o PDF estiver na pasta)
           <a class="btn btn-ghost" href="curriculo-flavio-barbosa.pdf" download>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
             Baixar currículo
           </a>
-          -->
         </div>
       </div>
 
@@ -66,6 +65,33 @@
       </div>
     </section>
 
+    <section id="impacto" class="container section">
+      <p class="eyebrow">// impacto</p>
+      <h2>Resultados que eu já entreguei</h2>
+      <div class="stats">
+        <div class="stat">
+          <p class="stat-num">&lt; 30 min</p>
+          <p class="stat-label">para lançar a escala no PontoMais</p>
+          <p class="stat-ctx">Antes levava praticamente um dia inteiro. Automação que eu criei em JavaScript.</p>
+        </div>
+        <div class="stat">
+          <p class="stat-num">48 min</p>
+          <p class="stat-label">para montar a escala de uma empresa cliente</p>
+          <p class="stat-ctx">Antes eram 2 a 3 dias e mais de uma pessoa. Com o Codyla Folgas, sistema que eu desenvolvi.</p>
+        </div>
+        <div class="stat">
+          <p class="stat-num">0</p>
+          <p class="stat-label">erros manuais no relatório de custo mensal</p>
+          <p class="stat-ctx">A automação acabou com os pequenos erros do processo feito à mão.</p>
+        </div>
+        <div class="stat">
+          <p class="stat-num">~200</p>
+          <p class="stat-label">colaboradores na rotina de DP</p>
+          <p class="stat-ctx">Mais de 7 anos conhecendo a regra de negócio por dentro.</p>
+        </div>
+      </div>
+    </section>
+
     <section id="sobre" class="container section">
       <p class="eyebrow">// sobre</p>
       <h2>Do Departamento Pessoal para o código</h2>
@@ -79,17 +105,17 @@
         <div class="box">
           <p class="step-num">02 · VIRADA</p>
           <h3>Automatizando o trabalho</h3>
-          <p>Comecei com scripts em Python para tarefas repetitivas e descobri que gostava mais de construir do que de repetir.</p>
+          <p>Comecei automatizando as tarefas repetitivas do DP com código e descobri que gostava mais de construir do que de repetir.</p>
         </div>
         <div class="box">
           <p class="step-num">03 · FORMAÇÃO</p>
           <h3>ADS na Estácio</h3>
-          <p>Análise e Desenvolvimento de Sistemas, além de Gestão de RH e pós em Gestão de Pessoas e Liderança.</p>
+          <p>Análise e Desenvolvimento de Sistemas, bootcamp de Java da DIO, graduação em Gestão de RH e pós em Gestão de Pessoas e Liderança.</p>
         </div>
         <div class="box box-accent">
           <p class="step-num accent">04 · HOJE</p>
           <h3>Back-end Java + SQL</h3>
-          <p>Construindo sistemas que resolvem problemas reais de RH/DP com o olhar de quem conhece a regra de negócio por dentro.</p>
+          <p>Fundador do Codyla, construindo sistemas que resolvem problemas reais de RH/DP com o olhar de quem conhece a regra de negócio por dentro.</p>
         </div>
       </div>
     </section>
@@ -102,15 +128,15 @@
         </div>
         <div class="filters" role="group" aria-label="Filtrar projetos"></div>
       </div>
-      <!-- ===== CASE: SISTEMA DE ESCALAS ===== -->
+      <!-- ===== CASE: CODYLA FOLGAS ===== -->
       <article class="case">
         <div class="case-head">
           <div class="case-meta">
-            <span class="status" style="--status:#FBBF24">Em desenvolvimento</span>
+            <span class="status" style="--status:#4ADE80">Em produção</span>
             <span class="case-kind">SaaS · B2B</span>
           </div>
-          <h3 class="case-title">Sistema de Escalas de Folga</h3>
-          <p class="case-sub">Um <strong>SaaS</strong> que eu idealizei e estou construindo do zero, da regra de negócio ao banco de dados.</p>
+          <h3 class="case-title">Codyla Folgas</h3>
+          <p class="case-sub">SaaS de escalas de folga, um produto do <strong>Codyla</strong>, empresa de software que eu fundei. Idealizei e desenvolvi do zero, da regra de negócio ao servidor.</p>
         </div>
 
         <div class="case-grid">
@@ -124,49 +150,89 @@
           </div>
         </div>
 
-        <p class="case-label">// destaques técnicos</p>
-        <div class="features">
-          <div class="feature"><h4>Multiempresa</h4><p>Área de administração para cadastrar, ativar, desativar e arquivar empresas clientes, com exclusão lógica (soft delete).</p></div>
-          <div class="feature"><h4>Login com segurança</h4><p>Autenticação por e-mail e senha, troca obrigatória no primeiro acesso e recuperação de senha preparada.</p></div>
-          <div class="feature"><h4>Escala no banco</h4><p>Funcionários, horários, marcações, feriados e regime de trabalho persistidos no PostgreSQL.</p></div>
-          <div class="feature"><h4>Migrações próprias</h4><p>Estrutura do banco versionada com migrações escritas à mão, do zero.</p></div>
-          <div class="feature"><h4>Back-end em Java</h4><p>API em Spring Boot, com o banco rodando em contêiner Docker.</p></div>
-          <div class="feature"><h4>Do protótipo ao produto</h4><p>Começou em HTML/JS e evoluiu para um sistema completo, com back-end, banco e login.</p></div>
+        <p class="case-label">// resultado no primeiro cliente</p>
+        <div class="ba">
+          <div class="ba-box"><small>antes</small><b>2 a 3 dias</b><p>e mais de uma pessoa para montar a escala</p></div>
+          <div class="ba-arrow" aria-hidden="true">→</div>
+          <div class="ba-box after"><small>com o Codyla Folgas</small><b>48 minutos</b><p>para a escala nova, separando por setores</p></div>
         </div>
 
-        <!-- PRINTS (escondidos até ter as imagens)
         <div class="shots">
-          <div class="shot">Print da tela de login</div>
-          <div class="shot">Print da escala do mês</div>
-          <div class="shot">Print da administração de empresas</div>
+          <figure class="shot-fig"><img class="shot-img" src="prints/folgas-escala.png" alt="Tela da escala do mês no Codyla Folgas" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>Escala do mês</figcaption></figure>
+          <figure class="shot-fig"><img class="shot-img" src="prints/folgas-admin.png" alt="Tela de administração de empresas no Codyla Folgas" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>Administração de empresas</figcaption></figure>
+          <figure class="shot-fig"><img class="shot-img" src="prints/folgas-login.png" alt="Tela de login do Codyla Folgas" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>Tela de login</figcaption></figure>
         </div>
-        -->
+
+        <p class="case-label">// destaques técnicos</p>
+        <div class="features">
+          <div class="feature"><h4>Multiempresa</h4><p>Área de administração para cadastrar, ativar, desativar e arquivar empresas clientes, com exclusão lógica (soft delete) e isolamento dos dados entre empresas.</p></div>
+          <div class="feature"><h4>Segurança</h4><p>Spring Security com verificação em duas etapas, limite de tentativas por IP, troca obrigatória de senha no primeiro acesso e recuperação por e-mail.</p></div>
+          <div class="feature"><h4>Escala no banco</h4><p>Funcionários, horários, marcações, feriados e regime de trabalho persistidos no PostgreSQL, com migrações escritas à mão.</p></div>
+          <div class="feature"><h4>Testes automáticos</h4><p>Testes de isolamento entre empresas, bloqueio de login e salvar/carregar escala.</p></div>
+          <div class="feature"><h4>Em produção</h4><p>No ar em app.codyla.com.br: VPS Linux, Docker, Nginx e HTTPS, com monitoramento de disponibilidade.</p></div>
+          <div class="feature"><h4>Do protótipo ao produto</h4><p>Começou em HTML/JS para validar a ideia e virou um sistema completo em Java com Spring Boot.</p></div>
+        </div>
 
         <div class="case-grid">
           <div class="case-block">
             <p class="case-label">// linha do tempo</p>
             <ol class="timeline">
               <li><strong>Protótipo</strong> em HTML, CSS e JavaScript para validar a ideia</li>
-              <li class="now"><strong>SaaS em Java</strong> com Spring Boot, PostgreSQL, login e multiempresa <span class="tag">agora</span></li>
-              <li><strong>Próximos passos:</strong> módulo de controle de férias</li>
+              <li><strong>SaaS em Java</strong> com Spring Boot, PostgreSQL, login e multiempresa</li>
+              <li class="now"><strong>Em produção</strong>, com o primeiro cliente usando <span class="tag">agora</span></li>
+              <li><strong>Próximo:</strong> Codyla Férias, para escala e controle de férias</li>
             </ol>
           </div>
           <div class="case-block">
             <p class="case-label">// por trás do produto</p>
             <ul class="checklist">
               <li>Marca própria, com manual de identidade visual</li>
+              <li>Pedido de registro da marca no INPI</li>
               <li>Site institucional com domínio próprio e HTTPS</li>
-              <li>DNS configurado no Registro.br</li>
-              <li>Formulário de contato integrado</li>
               <li>Código versionado no GitHub, em organização própria</li>
+              <li>Monitoramento com alerta por e-mail</li>
             </ul>
           </div>
         </div>
 
         <div class="case-foot">
           <div class="tags">
-            <span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span><span class="tag">SQL</span><span class="tag">HTML · CSS · JS</span>
+            <span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Spring Security</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span><span class="tag">Nginx</span><span class="tag">JUnit</span>
           </div>
+          <a class="btn" href="https://codyla.com.br" target="_blank" rel="noopener">Conhecer o Codyla Folgas
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- ===== CASE: AUTOMAÇÕES DE DP ===== -->
+      <article class="case">
+        <div class="case-head">
+          <div class="case-meta">
+            <span class="status" style="--status:#4ADE80">Em uso no trabalho</span>
+            <span class="case-kind">Automação · JavaScript</span>
+          </div>
+          <h3 class="case-title">Automações de Departamento Pessoal</h3>
+          <p class="case-sub">Ferramentas que eu criei para tirar o trabalho repetitivo da minha rotina de DP. <strong>Código rodando de verdade, dentro da empresa.</strong></p>
+        </div>
+
+        <div class="auto-grid">
+          <div class="auto-text">
+            <p class="case-label">// gerador de script para o PontoMais</p>
+            <p class="auto-desc">Escolho o mês, os dias de folga e o turno. A página gera um script em JavaScript que, colado no console do PontoMais, preenche a escala do mês inteiro sozinho, já tratando a troca de 6x1 para 5x2 no meio do mês.</p>
+            <div class="ba ba-compact">
+              <div class="ba-box"><small>antes</small><b>~1 dia</b><p>lançando a escala à mão</p></div>
+              <div class="ba-arrow" aria-hidden="true">→</div>
+              <div class="ba-box after"><small>depois</small><b>&lt; 30 min</b><p>com o script gerado</p></div>
+            </div>
+            <p class="case-label" style="margin-top:24px">// relatório de custo mensal</p>
+            <p class="auto-desc">Automação do relatório mensal de custos de pessoal, que acabou com os pequenos erros do processo manual.</p>
+          </div>
+          <figure class="shot-fig shot-tall"><img class="shot-img" src="prints/gerador-pontomais.png" alt="Tela do gerador de script para o PontoMais" loading="lazy" onerror="this.parentNode.classList.add('missing')"><figcaption>Gerador de script para o PontoMais</figcaption></figure>
+        </div>
+
+        <div class="case-foot">
+          <div class="tags"><span class="tag">JavaScript</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Automação</span></div>
         </div>
       </article>
 
@@ -192,18 +258,19 @@
         <div class="box">
           <h3>Uso hoje</h3>
           <div class="chips">
-            <span class="tech">Java</span><span class="tech">Spring Boot</span><span class="tech">PostgreSQL</span>
-            <span class="tech">SQL</span><span class="tech">Docker</span><span class="tech">Python</span>
-            <span class="tech">HTML · CSS · JS</span><span class="tech">Git · GitHub</span><span class="tech">IntelliJ IDEA</span>
+            <span class="tech">Java</span><span class="tech">Spring Boot</span><span class="tech">Spring Security</span>
+            <span class="tech">PostgreSQL</span><span class="tech">MySQL</span><span class="tech">SQL</span>
+            <span class="tech">Testes · JUnit</span><span class="tech">Docker</span><span class="tech">Nginx · HTTPS</span>
+            <span class="tech">Linux (VPS)</span><span class="tech">JavaScript</span><span class="tech">HTML · CSS</span>
+            <span class="tech">Python</span><span class="tech">Git · GitHub</span><span class="tech">IntelliJ IDEA</span>
           </div>
         </div>
         <div class="box box-dashed">
           <h3>Estudando agora</h3>
           <div class="chips">
-            <span class="tech tech-outline">Spring Security · JWT</span>
-            <span class="tech tech-outline">Testes com JUnit</span>
             <span class="tech tech-outline">Microsserviços</span>
-            <span class="tech tech-outline">Nuvem</span>
+            <span class="tech tech-outline">Nuvem (AWS)</span>
+            <span class="tech tech-outline">Mensageria (Kafka)</span>
           </div>
         </div>
       </div>
@@ -221,6 +288,7 @@
         <div class="socials">
           <a class="btn-ghost social" href="https://github.com/Flaviobll" target="_blank" rel="noopener">GitHub</a>
           <a class="btn-ghost social" href="https://www.linkedin.com/in/flaviobarbosaa" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn-ghost social" href="https://codyla.com.br" target="_blank" rel="noopener">Codyla</a>
         </div>
       </div>
       <p class="footer">flaviobarbosa.dev.br · feito com café e Java</p>

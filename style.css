@@ -162,6 +162,41 @@ h2 { margin-bottom: 36px; font-size: clamp(30px, 5vw, 40px); line-height: 1.15; 
 .projects:not(:empty) { margin-top: 20px; }
 @media (max-width: 560px) { .case { padding: 22px; } }
 
+/* Impacto */
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+.stat { padding: 26px 24px; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; }
+.stat-num { font-size: clamp(34px, 4vw, 44px); font-weight: 800; letter-spacing: -.03em; line-height: 1; color: var(--accent); white-space: nowrap; }
+.stat-label { margin-top: 12px !important; font-size: 16px; font-weight: 600; color: var(--text); }
+.stat-ctx { margin-top: 6px !important; font-size: 14px; color: var(--muted); }
+
+/* Antes e depois */
+.ba { display: grid; grid-template-columns: 1fr auto 1fr; gap: 14px; align-items: stretch; margin-top: -14px; }
+.ba-box { padding: 18px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface-2); }
+.ba-box.after { border-color: var(--accent); }
+.ba-box small { font: 600 12px var(--mono); color: var(--muted); text-transform: uppercase; }
+.ba-box b { display: block; margin-top: 6px; font-size: 26px; font-weight: 800; }
+.ba-box.after b { color: var(--accent); }
+.ba-box p { margin-top: 4px; font-size: 14px; color: var(--muted); }
+.ba-arrow { display: grid; place-items: center; color: var(--accent); font-size: 26px; }
+.ba-compact { margin-top: 16px; }
+.case + .case { margin-top: 24px; }
+
+/* Prints */
+.shot-fig { margin: 0; }
+.shot-fig figcaption { margin-top: 8px; font: 13px var(--mono); color: var(--muted); }
+.shot-fig.missing { display: none; }
+.shots:not(:has(.shot-fig:not(.missing))) { display: none; }
+
+/* Case das automações */
+.auto-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 28px; align-items: start; }
+.auto-desc { font-size: 15px; color: var(--text-2); }
+.shot-tall .shot-img { aspect-ratio: auto; max-height: 520px; object-fit: contain; background: var(--surface-2); }
+
+@media (max-width: 560px) {
+  .ba { grid-template-columns: 1fr; }
+  .ba-arrow { transform: rotate(90deg); }
+}
+
 @media (max-width: 560px) {
   .hero { padding-top: 56px; gap: 36px; }
   .nav-links .navlink { display: none; }

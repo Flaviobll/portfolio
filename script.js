@@ -13,6 +13,7 @@ const QUERIES = [
       ['cargo', 'Analista de Adm. de Pessoal Jr.'],
       ['cidade', 'Rio de Janeiro, RJ'],
       ['foco', 'Back-end Java · SQL'],
+      ['projeto', 'Codyla Folgas (em produção)'],
     ],
   },
   {
@@ -22,7 +23,7 @@ const QUERIES = [
       ['Java', 'linguagem principal'],
       ['Spring Boot', 'APIs e sistemas web'],
       ['PostgreSQL', 'banco dos meus sistemas'],
-      ['Python', 'automações do DP'],
+      ['Docker', 'deploy com Nginx e HTTPS'],
     ],
   },
   {
