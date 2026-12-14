@@ -13,7 +13,7 @@ const QUERIES = [
       ['cargo', 'Analista de Adm. de Pessoal Jr.'],
       ['cidade', 'Rio de Janeiro, RJ'],
       ['foco', 'Back-end Java · SQL'],
-      ['projeto', 'Codyla Folgas (em produção)'],
+      ['projetos', 'Codyla Folgas (no ar) · Codyla Férias (em desenvolvimento)'],
     ],
   },
   {
