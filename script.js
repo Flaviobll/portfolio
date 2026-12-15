@@ -153,11 +153,11 @@ const ALL_PROJECTS = [
   {
     title: 'Automações de DP',
     hidden: true, // apague esta linha para o projeto voltar a aparecer
-    cmd: 'python relatorio_custos.py',
+    cmd: 'node gerar_escala.js',
     status: 'done',
-    cats: ['Python'],
+    cats: ['JavaScript'],
     desc: 'Scripts que lançam escalas de folga e montam o relatório mensal de custos de pessoal.',
-    tags: ['Python', 'Automação'],
+    tags: ['JavaScript', 'Automação'],
     code: 'https://github.com/Flaviobll',
     demo: '',
   },
@@ -165,7 +165,7 @@ const ALL_PROJECTS = [
 
 const PROJECTS = ALL_PROJECTS.filter((p) => !p.hidden);
 
-const FILTERS = ['Todos', 'Java', 'SQL', 'Python'];
+const FILTERS = ['Todos', 'Java', 'SQL', 'JavaScript'];
 const filtersEl = document.querySelector('.filters');
 const projectsEl = document.querySelector('.projects');
 let currentFilter = 'Todos';
